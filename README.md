@@ -2,7 +2,7 @@
 
 This repository contains R code to evaluate the tail calibration of probabilistic forecasts, as introduced in the following pre-print.
 
-> Allen, S., Koh, J., Segers, J. and Ziegel, J. (2024). 
+> Allen, S., Koh, J., Segers, J. and Ziegel, J. (2025). 
 > Tail calibration of probabilistic forecasts.
 > Journal of the American Statistical Association, 120, 2796-2808.
 > [doi.org/10.1080/01621459.2025.2506194](https://doi.org/10.1080/01621459.2025.2506194).
